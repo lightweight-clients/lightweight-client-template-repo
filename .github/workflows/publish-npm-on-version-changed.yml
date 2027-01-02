@@ -14,8 +14,8 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 26
           registry-url: 'https://registry.npmjs.org'
@@ -23,4 +23,4 @@ jobs:
         run: npm install -g npm@latest
       - run: npm ci
       - run: npm run prepack
-      - uses: JS-DevTools/npm-publish@v4
+      - uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4
